@@ -1,9 +1,8 @@
 Welcome to the wiki-demo wiki!
 
 ## Titre de niveau 2
-
+[[Ma page de demo]]
 ### Titre de niveau 3
-
 
 ```mermaid
 pie title NETFLIX
@@ -12,3 +11,4 @@ pie title NETFLIX
 ```
 
 ## Un diagramme de classe
+
