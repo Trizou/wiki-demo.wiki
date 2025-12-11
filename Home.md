@@ -1,4 +1,5 @@
 Welcome to the wiki-demo wiki!
+
 [[Ma page de demo 1]]
 ## Titre de niveau 2
 [[Ma page de demo]]
